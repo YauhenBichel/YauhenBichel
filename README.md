@@ -6,6 +6,7 @@
 > **Open to Staff / Principal / Lead engineering roles — AI & ML platforms,
 > data infrastructure and distributed backends. London or remote.**
 > [yauhen.bichel@gmail.com](mailto:yauhen.bichel@gmail.com) ·
+> [Portfolio](https://yauhenbichel.github.io/eugenebichel.github.io/) ·
 > [LinkedIn](https://www.linkedin.com/in/yauhen-bichel) ·
 > [Medium](https://medium.com/@yauhen.bichel) ·
 > [Hugging Face](https://huggingface.co/YauhenBichel)
@@ -31,6 +32,8 @@ Apps Library, and still run it.
 **Python · Java · Go · TypeScript · C#/.NET** on **AWS · GCP · Azure** · Terraform certified
 
 🏅 **Recognition:** invited by GitHub's open source team to the **GitHub Maintainer Advisory Network** (2026), an invitation-only group of open-source maintainers who preview new GitHub features and give feedback directly to the teams building them.
+
+📂 **[Portfolio: all my public projects](https://yauhenbichel.github.io/eugenebichel.github.io/)** — grouped by theme, each with what it does, why it helps, measured results and links.
 
 ---
 
