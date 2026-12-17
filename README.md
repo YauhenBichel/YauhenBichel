@@ -9,6 +9,7 @@
 > [LinkedIn](https://www.linkedin.com/in/yauhen-bichel) ·
 > [Medium](https://medium.com/@yauhen.bichel) ·
 > [Hugging Face](https://huggingface.co/YauhenBichel)
+> [Yauhen Bichel Profile](https://yauhenbichel.github.io/)
 
 ## What I do
 
